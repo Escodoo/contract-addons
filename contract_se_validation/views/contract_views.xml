@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!--
+  Copyright 2026 - TODAY, Cristiano Mafra Junior <cristiano.mafra@escodoo.com.br>
+  License AGPL-3.0 or later (https://www.gnu.org/licenses/agpl).
+-->
+<odoo>
+    <record id="contract_contract_form_view_se_validation" model="ir.ui.view">
+        <field name="name">contract_se_validation.contract.contract.form</field>
+        <field name="model">contract.contract</field>
+        <field name="inherit_id" ref="contract.contract_contract_form_view" />
+        <field name="arch" type="xml">
+            <button name="recurring_create_invoice" position="after">
+                <button
+                    name="action_validate_se_fiscal_lines"
+                    type="object"
+                    string="Validate SE Fiscal Lines"
+                    groups="base.group_user"
+                />
+            </button>
+        </field>
+    </record>
+</odoo>

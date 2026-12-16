@@ -15,6 +15,7 @@
     ],
     "data": [
         "views/res_company_views.xml",
+        "views/contract_views.xml",
     ],
     "maintainers": ["CristianoMafraJunior"],
     "application": False,
