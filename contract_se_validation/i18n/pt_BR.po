@@ -1,0 +1,81 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* contract_se_validation
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 16.0\n"
+"Report-Msgid-Bugs-To: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: pt_BR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: contract_se_validation
+#. odoo-python
+#: code:addons/contract_se_validation/models/contract_contract.py:0
+#: code:addons/contract_se_validation/models/contract_contract.py:0
+#, python-format
+msgid "(empty)"
+msgstr "(vazio)"
+
+#. module: contract_se_validation
+#: model:ir.model,name:contract_se_validation.model_res_company
+msgid "Companies"
+msgstr "Empresas"
+
+#. module: contract_se_validation
+#: model:ir.model,name:contract_se_validation.model_contract_contract
+msgid "Contract"
+msgstr "Contrato"
+
+#. module: contract_se_validation
+#. odoo-python
+#: code:addons/contract_se_validation/models/contract_contract.py:0
+#, python-format
+msgid ""
+"Contract %(contract)s (SE document): all lines must have the same fiscal operation and the same tax rates as the 1st line.\n"
+"\n"
+"Mismatches:\n"
+"- %(mismatches)s"
+msgstr ""
+"Contrato %(contract)s (documento SE): todas as linhas devem ter a mesma operação fiscal e as mesmas alíquotas da 1ª linha.\n"
+"\n"
+"Divergências:\n"
+"- %(mismatches)s"
+
+#. module: contract_se_validation
+#: model:ir.model.fields,field_description:contract_se_validation.field_res_company__enforce_se_fiscal_lines_consistency
+msgid "Enforce SE Fiscal Lines Consistency"
+msgstr "Exigir Consistência Fiscal em Linhas SE"
+
+#. module: contract_se_validation
+#: model:ir.model.fields,help:contract_se_validation.field_res_company__enforce_se_fiscal_lines_consistency
+msgid ""
+"If checked, generating a recurring invoice from a contract whose first line "
+"is a SE (Serviço) fiscal document blocks the generation when other lines "
+"diverge from it in fiscal operation or tax rates."
+msgstr ""
+"Se marcado, gerar a fatura recorrente de um contrato cuja primeira linha "
+"seja um documento fiscal SE (Serviço) bloqueia a geração quando as demais "
+"linhas divergirem dela na operação fiscal ou nas alíquotas de impostos."
+
+#. module: contract_se_validation
+#. odoo-python
+#: code:addons/contract_se_validation/models/contract_contract.py:0
+#, python-format
+msgid ""
+"Line %(position)s (%(product)s) - %(label)s: %(value)s | 1st line: "
+"%(reference_value)s"
+msgstr ""
+"Linha %(position)s (%(product)s) - %(label)s: %(value)s | 1ª linha: "
+"%(reference_value)s"
+
+#. module: contract_se_validation
+#: model:ir.model.fields,field_description:contract_se_validation.field_contract_contract__smart_search
+#: model:ir.model.fields,field_description:contract_se_validation.field_res_company__smart_search
+msgid "Smart Search"
+msgstr "Busca Inteligente"
